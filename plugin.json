@@ -6,5 +6,9 @@
   "dailyAV": {
     "url": "https://raw.githubusercontent.com/pgxrpbwvb76/telebox/refs/heads/main/dailyAV.ts",
     "desc": "每天从 Emby 获取 AV 资源，并推送到 Telegram"
+  },
+  "PT":{
+    "url";"https://raw.githubusercontent.com/pgxrpbwvb76/telebox/refs/heads/main/pt.ts",
+   "desc":"神秘的插件"
   }
 }
